@@ -42,7 +42,7 @@ O STF homologou acordo entre União, Comitê Gestor do IBS e confederações (CN
 |---|---|
 | até 31/12/2026 | regime atual + ano-teste (CBS 0,9%, IBS 0,1%) |
 | 01/01 a 28/02/2027 | PIS/COFINS, IPI, IOF-Seguros, ICMS e ISS como hoje; EFD-Contribuições e DCTFWeb normais |
-| a partir de 01/03/2027 | CBS 10,4%, IBS 0,05% + 0,05%, Imposto Seletivo; PIS/COFINS extintos |
+| a partir de 01/03/2027 | CBS 10,4%, IBS 0,05% + 0,05%, Imposto Seletivo; PIS/COFINS extintos; **CNPJ da pessoa física (CNPJ técnico)** obrigatório — ver [[CNPJ da pessoa física (CNPJ técnico) - quem precisa e prazos]] |
 
 ## Em aberto (aguardar Receita, CGIBS e Notas Técnicas)
 - Como preencher IBS/CBS nas notas de janeiro e fevereiro (alíquotas de teste de 2026? só informativo?). A NT v1.61 hoje valida alíquotas por **ano** de emissão (UB18-10, UB37-10, UB56-20) — deve haver ajuste.
@@ -60,6 +60,7 @@ O STF homologou acordo entre União, Comitê Gestor do IBS e confederações (CN
 - Conferir a íntegra e o referendo no portal do STF.
 
 ## Relacionadas
+- [[CNPJ da pessoa física (CNPJ técnico) - quem precisa e prazos]]
 - [[Transição 2026-2033 e alíquotas de 2027]]
 - [[Prazos de obrigatoriedade dos documentos fiscais (RTC)]]
 - [[Imposto Seletivo - regime de 2027]]

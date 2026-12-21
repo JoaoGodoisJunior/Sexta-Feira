@@ -22,6 +22,7 @@ Porta de entrada da Sexta-Feira para IBS, CBS e Imposto Seletivo: da lei à nota
 |---|---|
 | ⚠ **Adiamento para 01/03/2027 (STF, 21/12/2026 — aguardando referendo)** | [[Adiamento para 01-03-2027 - acordo homologado no STF (ADI 8053 e 8071)]] |
 | Linha do tempo e alíquotas de 2027 | [[Transição 2026-2033 e alíquotas de 2027]] |
+| CNPJ da pessoa física (CNPJ técnico) | [[CNPJ da pessoa física (CNPJ técnico) - quem precisa e prazos]] |
 | Quando cada documento passa a exigir IBS/CBS | [[Prazos de obrigatoriedade dos documentos fiscais (RTC)]] |
 | NF-e: campos novos, finalidades 5 e 6, referenciamento | [[NF-e RTC - campos novos, finalidades e referenciamento]] |
 | Como escolher CST e cClassTrib | [[CST e cClassTrib - como classificar o item]] |
