@@ -133,6 +133,11 @@ def validar(caminho_xml, pasta_schema):
     })
 
     compra_gov = ide.find("n:gCompraGov", NS) is not None
+    if dh[:7] in ("2027-01", "2027-02"):
+        achado(achados, "aviso", "Coerência", "ide · dhEmi",
+               "Nota de janeiro/fevereiro de 2027: pelo acordo homologado no STF (ADIs 8.053/8.071, 21/12/2026, ad referendum), "
+               "PIS/COFINS, IPI, ICMS e ISS seguem como em 2026 e a CBS/IBS de 2027 só começa em 01/03/2027.",
+               "Conferir a orientação da RFB/CGIBS para o preenchimento de IBS/CBS no bimestre; o validador não checa alíquotas nesse período.")
     nota_normal = (t(ide, "n:finNFe") or "1") == "1"
 
     # ---------- Camada 2: itens ----------
@@ -179,7 +184,7 @@ def validar(caminho_xml, pasta_schema):
                            "No ano-teste de 2026 o IBS é de 0,1%. Confira se há redução, isenção ou outro tratamento que justifique.")
                 # 2027-2028: IBS 0,05% UF + 0,05% Mun (LC 214, art. 344; NT v1.61 UB18-10/UB37-10);
                 # CBS 2027 = 10,5% (Res. SF 61/2026) - 0,1 ponto (LC 214, art. 347) = 10,4% (UB56-20)
-                if ano in ("2027", "2028") and nota_normal and not tem_reducao and not compra_gov:
+                if ano in ("2027", "2028") and dh[:7] >= "2027-03" and nota_normal and not tem_reducao and not compra_gov:
                     esperado_aliq = {"gIBSUF": Decimal("0.05"), "gIBSMun": Decimal("0.05")}
                     if ano == "2027":
                         esperado_aliq["gCBS"] = Decimal("10.4")

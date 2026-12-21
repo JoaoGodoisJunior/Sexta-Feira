@@ -4,13 +4,15 @@ area: Tributário
 modulo: Reforma Tributária
 temas: [base de cálculo IBS CBS, cálculo por fora, valor líquido, vProd, vItem, vNFTot, ICMS na base, alíquota reduzida]
 fontes: [lcp-214-2025-01-16, NT 2025.002-RTC v1.61 - IBS CBS IS, NT 2026.008-RTC v1.00 - Valor líquido do produto]
-status: válida
-revisar_em: 2027-02-28
+status: revisar
+revisar_em: 2026-12-28
 vigencia_conferida_em: 2026-12-21 (LC 214 de 28/08/2026 e NT v1.61 na base)
 certeza: texto expresso (base, art. 12); controvertido (IBS/CBS na base do ICMS)
 ---
 
 # Cálculo do IBS e da CBS na NF-e: base, valor líquido e total
+
+> ⚠ **Atualização 21/12/2026 — adiamento para 01/03/2027.** O STF homologou (ad referendum do Plenário) acordo que mantém PIS/COFINS, IPI, IOF-Seguros, ICMS e ISS de 01/01 a 28/02/2027 e leva para **01/03/2027** o início da CBS, das novas alíquotas do IBS e do Imposto Seletivo. As datas de 2027 abaixo valem **a partir de 01/03/2027**, salvo onde indicado. Ver [[Adiamento para 01-03-2027 - acordo homologado no STF (ADI 8053 e 8071)]].
 
 ## Em uma frase
 IBS e CBS são calculados **por fora**, sobre o valor da operação **sem** ICMS, ISS, PIS, COFINS, IPI e sem eles mesmos; o Imposto Seletivo, ao contrário, **entra** na base. Na nota: preço líquido → vProd (com ICMS) → vItem e vNFTot (com IBS, CBS e IS).
@@ -64,6 +66,7 @@ Diferença de **R$ 21,51 por R$ 1.000 líquidos**. A LC 214 trata da base do IBS
 - Aula: Imersão Documentos Fiscais, Aula 1 (Marla Murillo, 21/12/2026), slides 7, 32 a 37 e 43; casos 1 e 2.
 
 ## Relacionadas
+- [[Adiamento para 01-03-2027 - acordo homologado no STF (ADI 8053 e 8071)]]
 - [[Transição 2026-2033 e alíquotas de 2027]]
 - [[CST e cClassTrib - como classificar o item]]
 - [[Imposto Seletivo - regime de 2027]]

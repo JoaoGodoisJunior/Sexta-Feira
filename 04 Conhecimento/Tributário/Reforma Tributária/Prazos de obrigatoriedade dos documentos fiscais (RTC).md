@@ -5,12 +5,14 @@ modulo: Reforma Tributária
 temas: [obrigatoriedade, DF-e, NF-e, NFS-e, Simples Nacional, cronograma, penalidades]
 fontes: [Ato Conjunto RFB/CGIBS 4/2026, Ato Conjunto RFB/CGIBS 7/2026, NT 2025.002-RTC v1.61, lcp-214-2025-01-16]
 status: revisar
-revisar_em: 2027-01-15
+revisar_em: 2026-12-28
 vigencia_conferida_em: 2026-12-21 (somente pelo material do curso; Atos Conjuntos não estão na base)
 certeza: entendimento predominante (datas tiradas do curso; conferir nos Atos Conjuntos)
 ---
 
 # Prazos de obrigatoriedade dos documentos fiscais (RTC)
+
+> ⚠ **Atualização 21/12/2026 — adiamento para 01/03/2027.** O STF homologou (ad referendum do Plenário) acordo que mantém PIS/COFINS, IPI, IOF-Seguros, ICMS e ISS de 01/01 a 28/02/2027 e leva para **01/03/2027** o início da CBS, das novas alíquotas do IBS e do Imposto Seletivo. As datas de 2027 abaixo valem **a partir de 01/03/2027**, salvo onde indicado. Ver [[Adiamento para 01-03-2027 - acordo homologado no STF (ADI 8053 e 8071)]].
 
 ## Em uma frase
 O regime normal já está obrigado a informar IBS e CBS em quase todos os documentos desde 2026. Em 2027 entram combustíveis, importação e bens imateriais, e o Simples Nacional entra em janeiro (serviço) e em março (mercadoria).
@@ -23,6 +25,8 @@ O regime normal já está obrigado a informar IBS e CBS em quase todos os docume
 | 01/12/2026 | NF-e de IBS/CBS por quem **não é contribuinte do ICMS** (ex.: prestador que vende bem do ativo — NT 2026.007, emissão sem IE pela SVRS) |
 
 ## Entra em 2027
+> As datas de obrigatoriedade técnica abaixo foram fixadas antes do acordo no STF; aguardar ajuste dos Atos Conjuntos e das NTs para o novo marco de 01/03/2027.
+
 | A partir de | Documento e operação |
 |---|---|
 | 01/01/2027 | NFS-e de bens imateriais, condomínio, locações e demais serviços; NF-e de combustíveis (monofásico) e de importação; Duimp; NFGas e NFAg; **Simples: NFS-e em geral** |
@@ -61,6 +65,7 @@ O regime normal já está obrigado a informar IBS e CBS em quase todos os docume
 - [[NT 2025.002-RTC v1.61 - IBS CBS IS]] — histórico e cronograma.
 
 ## Relacionadas
+- [[Adiamento para 01-03-2027 - acordo homologado no STF (ADI 8053 e 8071)]]
 - [[_Reforma Tributária - mapa do módulo]]
 - [[Simples Nacional na NF-e - puro, híbrido e sublimite]]
 - [[Eventos do IBS e da CBS na NF-e]]

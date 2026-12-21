@@ -5,12 +5,14 @@ modulo: Reforma Tributária
 temas: [CST IBS CBS, cClassTrib, cesta básica, redução 60%, bonificação, transferência, doação, exportação]
 fontes: [NT 2025.002-RTC v1.61 - IBS CBS IS, lcp-214-2025-01-16, tabela cClassTrib v1.71 (Portal NF-e)]
 status: revisar
-revisar_em: 2027-01-31
+revisar_em: 2026-12-28
 vigencia_conferida_em: 2026-12-21 (códigos tirados do curso, tabela v1.71 de 01/09/2026; a tabela não está na base)
 certeza: texto expresso para a mecânica (NT); códigos — conferir na tabela oficial vigente
 ---
 
 # CST e cClassTrib: como classificar o item
+
+> ⚠ **Atualização 21/12/2026 — adiamento para 01/03/2027.** O STF homologou (ad referendum do Plenário) acordo que mantém PIS/COFINS, IPI, IOF-Seguros, ICMS e ISS de 01/01 a 28/02/2027 e leva para **01/03/2027** o início da CBS, das novas alíquotas do IBS e do Imposto Seletivo. As datas de 2027 abaixo valem **a partir de 01/03/2027**, salvo onde indicado. Ver [[Adiamento para 01-03-2027 - acordo homologado no STF (ADI 8053 e 8071)]].
 
 ## Em uma frase
 O CST (3 dígitos) diz o tipo de tributação; o cClassTrib (6 dígitos) aponta o dispositivo exato da LC 214. Os dois saem da **operação e do produto**, nunca do hábito, e a tabela oficial liga cada código às regras de validação.
@@ -67,6 +69,7 @@ O CST (3 dígitos) diz o tipo de tributação; o cClassTrib (6 dígitos) aponta 
 - Aula: Imersão Documentos Fiscais, Aula 1 (Marla Murillo, 21/12/2026), slides 29 a 31 e casos 2 a 4.
 
 ## Relacionadas
+- [[Adiamento para 01-03-2027 - acordo homologado no STF (ADI 8053 e 8071)]]
 - [[Cálculo do IBS e da CBS na NF-e - base, valor líquido e total]]
 - [[NF-e RTC - campos novos, finalidades e referenciamento]]
 - [[_Reforma Tributária - mapa do módulo]]

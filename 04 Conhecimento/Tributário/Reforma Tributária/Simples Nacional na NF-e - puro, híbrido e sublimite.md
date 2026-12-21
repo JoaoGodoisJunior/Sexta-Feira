@@ -5,12 +5,14 @@ modulo: Reforma Tributária
 temas: [Simples Nacional, regime híbrido, IBS CBS por fora do DAS, gTribSN, CRT, tpRegimeIBSCBS, cAtivSN, crédito do adquirente]
 fontes: [NT 2026.005-RTC v1.00 - Simples Nacional, NT 2025.002-RTC v1.61 - IBS CBS IS, lcp-214-2025-01-16, lcp-123-2006-12-14]
 status: revisar
-revisar_em: 2027-02-15
+revisar_em: 2026-12-28
 vigencia_conferida_em: 2026-12-21 (base tem a NT 2026.005 v1.00; o curso usa a v1.01 — atualizar)
 certeza: texto expresso (leiaute); entendimento predominante (exclusão do ICMS do DAS na base do híbrido ainda sem orientação)
 ---
 
 # Simples Nacional na NF-e: puro, híbrido e sublimite
+
+> ⚠ **Atualização 21/12/2026 — adiamento para 01/03/2027.** O STF homologou (ad referendum do Plenário) acordo que mantém PIS/COFINS, IPI, IOF-Seguros, ICMS e ISS de 01/01 a 28/02/2027 e leva para **01/03/2027** o início da CBS, das novas alíquotas do IBS e do Imposto Seletivo. As datas de 2027 abaixo valem **a partir de 01/03/2027**, salvo onde indicado. Ver [[Adiamento para 01-03-2027 - acordo homologado no STF (ADI 8053 e 8071)]].
 
 ## Em uma frase
 No Simples **puro** o IBS/CBS está dentro do DAS: a nota só informa o valor (grupo gTribSN) e não soma ao total. No **híbrido** (opção pelo regime regular do IBS/CBS) a nota calcula como o regime normal e soma ao total, e o cliente se credita do destacado.
@@ -57,6 +59,7 @@ Percentuais do puro saem da partilha do Anexo I com a receita dos 12 meses — c
 - Aula: Imersão Documentos Fiscais, Aula 1 (Marla Murillo, 21/12/2026), slides 13, 23 e casos 5 a 7.
 
 ## Relacionadas
+- [[Adiamento para 01-03-2027 - acordo homologado no STF (ADI 8053 e 8071)]]
 - [[Prazos de obrigatoriedade dos documentos fiscais (RTC)]]
 - [[Cálculo do IBS e da CBS na NF-e - base, valor líquido e total]]
 - [[_Reforma Tributária - mapa do módulo]]

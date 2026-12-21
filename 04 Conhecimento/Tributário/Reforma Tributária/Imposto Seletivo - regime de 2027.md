@@ -5,15 +5,17 @@ modulo: Reforma Tributária
 temas: [Imposto Seletivo, IS 2027, regime de implementação gradual, fator de conversão, IPI verde, bebidas açucaradas, bebidas alcoólicas, fumígenos, veículos, concursos de prognósticos]
 fontes: [mpv-1399-2026-11-04, Lei 15.588/2026 (Cap. IV), lcp-214-2025-01-16, emc-132-2023-12-20]
 status: revisar
-revisar_em: 2027-01-31
+revisar_em: 2026-12-28
 vigencia_conferida_em: 2026-12-21 (MP na base; Lei 15.588/2026 conferida só pela estrutura no Planalto — anexos não comparados)
 certeza: texto expresso (MP 1.399 → Lei 15.588, Cap. IV); valores dos anexos — conferir na lei
 ---
 
 # Imposto Seletivo: regime de 2027
 
+> ⚠ **Atualização 21/12/2026 — adiamento para 01/03/2027.** O STF homologou (ad referendum do Plenário) acordo que mantém PIS/COFINS, IPI, IOF-Seguros, ICMS e ISS de 01/01 a 28/02/2027 e leva para **01/03/2027** o início da CBS, das novas alíquotas do IBS e do Imposto Seletivo. As datas de 2027 abaixo valem **a partir de 01/03/2027**, salvo onde indicado. Ver [[Adiamento para 01-03-2027 - acordo homologado no STF (ADI 8053 e 8071)]].
+
 ## Em uma frase
-De 02/02/2027 a 31/12/2027 o IS repete a carga regulatória do IPI: a alíquota é a do IPI de hoje multiplicada por um **fator de conversão** (porque o IS incide sobre o valor **sem** ICMS/PIS/COFINS), com reduções para veículos e embarcações sustentáveis, minerais a zero e 0,5% sobre apostas. A lei com as alíquotas de 2028 vem até 31/05/2027.
+Pela lei, de 02/02/2027 a 31/12/2027 o IS (com o acordo homologado no STF, a **cobrança começa em 01/03/2027**) repete a carga regulatória do IPI: a alíquota é a do IPI de hoje multiplicada por um **fator de conversão** (porque o IS incide sobre o valor **sem** ICMS/PIS/COFINS), com reduções para veículos e embarcações sustentáveis, minerais a zero e 0,5% sobre apostas. A lei com as alíquotas de 2028 vem até 31/05/2027.
 
 ## Fundamento
 - [[mpv-1399-2026-11-04]] — texto original (04/11/2026). **Conteúdo incorporado à Lei nº 15.588, de 15/12/2026, Cap. IV, arts. 17 a 34** (efeitos em 02/02/2027) — fundamentar pela lei; tabela de correspondência no arquivo da MP.
@@ -55,7 +57,7 @@ IS 2,6% = 26,00 → base do IBS/CBS = 1.026,00 → CBS 10,4% = 106,70 → IBS = 
 ## Na NF-e
 - Grupo `IS` no item (UB01): CSTIS, cClassTribIS, vBCIS, pIS, adRemIS/uTrib/qTrib (cigarros), vIS; total `ISTot` (W31). IS é por fora e soma ao total.
 - Campos novos e regras pela **NT 2026.013** (18/12/2026; produção dos campos em 02/02/2027; regras de validação em 15/03/2027) — **NT ainda não está na base**. Segundo o curso: pAlcool (teor alcoólico) e vTotalAlcoolFornecido (pequeno produtor).
-- A nota sem IS pode ser autorizada até as regras entrarem, mas **o imposto é devido desde 02/02/2027**.
+- A nota sem IS pode ser autorizada até as regras entrarem, mas **o imposto é devido desde o início da cobrança (01/03/2027, pelo acordo homologado no STF)**.
 
 ## Pontos de atenção
 - Os valores acima vêm da **MP**. Conferir na Lei 15.588/2026 se os anexos foram alterados na conversão.
@@ -71,6 +73,7 @@ IS 2,6% = 26,00 → base do IBS/CBS = 1.026,00 → CBS 10,4% = 106,70 → IBS = 
 - Aula: Imersão Documentos Fiscais, Aula 1 (Marla Murillo, 21/12/2026), slides 41 a 44.
 
 ## Relacionadas
+- [[Adiamento para 01-03-2027 - acordo homologado no STF (ADI 8053 e 8071)]]
 - [[Cálculo do IBS e da CBS na NF-e - base, valor líquido e total]]
 - [[Transição 2026-2033 e alíquotas de 2027]]
 - [[_Reforma Tributária - mapa do módulo]]

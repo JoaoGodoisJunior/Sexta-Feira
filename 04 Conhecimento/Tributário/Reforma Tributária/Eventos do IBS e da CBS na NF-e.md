@@ -5,12 +5,14 @@ modulo: Reforma Tributária
 temas: [eventos NF-e, IBS CBS, apuração assistida, data de entrega, vinculação do pagamento, imobilizado, ZFM, consórcio público, Simples, cancelamento de evento]
 fontes: [NT 2026.011 (eventos), NT 2026.006-RTC v1.01 - Vinculação do pagamento, NT 2026.005-RTC v1.00 - Simples Nacional, Ato Conjunto RFB/CGIBS 12/2026]
 status: revisar
-revisar_em: 2027-01-31
+revisar_em: 2026-12-28
 vigencia_conferida_em: 2026-12-21 (NT 2026.011 e Ato Conjunto 12/2026 não estão na base; dados do curso)
 certeza: entendimento predominante (conferir na NT 2026.011)
 ---
 
 # Eventos do IBS e da CBS na NF-e
+
+> ⚠ **Atualização 21/12/2026 — adiamento para 01/03/2027.** O STF homologou (ad referendum do Plenário) acordo que mantém PIS/COFINS, IPI, IOF-Seguros, ICMS e ISS de 01/01 a 28/02/2027 e leva para **01/03/2027** o início da CBS, das novas alíquotas do IBS e do Imposto Seletivo. As datas de 2027 abaixo valem **a partir de 01/03/2027**, salvo onde indicado. Ver [[Adiamento para 01-03-2027 - acordo homologado no STF (ADI 8053 e 8071)]].
 
 ## Em uma frase
 Nota de débito/crédito é para **valor novo** a lançar (multa, sinal, perda); evento é para quando a nota está certa mas **algo aconteceu depois** (data mudou, bem virou imobilizado, perda no caminho) ou quando a outra parte precisa **aceitar ou recusar**. Para todo evento: quem registra, sobre qual nota e até quando.
@@ -78,6 +80,7 @@ De 01 a 18/01/2027: controlar à parte devoluções e recusas parciais para regi
 - Aula: Imersão Documentos Fiscais, Aula 1 (Marla Murillo, 21/12/2026), slides 55 a 69.
 
 ## Relacionadas
+- [[Adiamento para 01-03-2027 - acordo homologado no STF (ADI 8053 e 8071)]]
 - [[NF-e RTC - campos novos, finalidades e referenciamento]]
 - [[Prazos de obrigatoriedade dos documentos fiscais (RTC)]]
 - [[_Reforma Tributária - mapa do módulo]]

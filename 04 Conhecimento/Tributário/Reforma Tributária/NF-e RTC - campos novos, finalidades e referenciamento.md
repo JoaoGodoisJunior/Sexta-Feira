@@ -4,13 +4,15 @@ area: Tributário
 modulo: Reforma Tributária
 temas: [NF-e, NFC-e, leiaute RTC, finNFe, nota de débito, nota de crédito, dPrevEntrega, compra governamental, bem móvel usado, doação, referenciamento]
 fontes: [NT 2025.002-RTC v1.61 - IBS CBS IS, lcp-214-2025-01-16]
-status: válida
-revisar_em: 2027-02-28
+status: revisar
+revisar_em: 2026-12-28
 vigencia_conferida_em: 2026-12-21 (NT v1.61 de 12/2026 na base)
 certeza: texto expresso (leiaute e regras da NT)
 ---
 
 # NF-e RTC: campos novos, finalidades e referenciamento
+
+> ⚠ **Atualização 21/12/2026 — adiamento para 01/03/2027.** O STF homologou (ad referendum do Plenário) acordo que mantém PIS/COFINS, IPI, IOF-Seguros, ICMS e ISS de 01/01 a 28/02/2027 e leva para **01/03/2027** o início da CBS, das novas alíquotas do IBS e do Imposto Seletivo. As datas de 2027 abaixo valem **a partir de 01/03/2027**, salvo onde indicado. Ver [[Adiamento para 01-03-2027 - acordo homologado no STF (ADI 8053 e 8071)]].
 
 ## Em uma frase
 A NF-e ganhou campos para o fisco montar a apuração assistida a partir da nota: duas finalidades novas (crédito e débito), data prevista de entrega, local da operação, compra governamental, bem usado, doação e um grupo IBSCBS por item.
@@ -78,6 +80,7 @@ Nota emitida em 29/01/2027 com entrega prevista para 03/02/2027: informar `dPrev
 - Aula: Imersão Documentos Fiscais, Aula 1 (Marla Murillo, 21/12/2026), slides 18 a 27.
 
 ## Relacionadas
+- [[Adiamento para 01-03-2027 - acordo homologado no STF (ADI 8053 e 8071)]]
 - [[Rejeições da NF-e RTC - regras que mais pegam]]
 - [[CST e cClassTrib - como classificar o item]]
 - [[_Reforma Tributária - mapa do módulo]]

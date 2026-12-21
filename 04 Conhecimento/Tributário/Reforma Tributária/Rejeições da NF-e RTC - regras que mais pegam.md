@@ -4,13 +4,15 @@ area: Tributário
 modulo: Reforma Tributária
 temas: [rejeição NF-e, regras de validação, UB, IBS CBS, cStat, validador]
 fontes: [NT 2025.002-RTC v1.61 - IBS CBS IS]
-status: válida
-revisar_em: 2027-03-15
+status: revisar
+revisar_em: 2026-12-28
 vigencia_conferida_em: 2026-12-21 (NT v1.61 na base)
 certeza: texto expresso
 ---
 
 # Rejeições da NF-e RTC: regras que mais pegam
+
+> ⚠ **Atualização 21/12/2026 — adiamento para 01/03/2027.** O STF homologou (ad referendum do Plenário) acordo que mantém PIS/COFINS, IPI, IOF-Seguros, ICMS e ISS de 01/01 a 28/02/2027 e leva para **01/03/2027** o início da CBS, das novas alíquotas do IBS e do Imposto Seletivo. As datas de 2027 abaixo valem **a partir de 01/03/2027**, salvo onde indicado. Ver [[Adiamento para 01-03-2027 - acordo homologado no STF (ADI 8053 e 8071)]].
 
 ## Em uma frase
 "A nota foi autorizada" não é teste de qualidade: a falta do grupo IBSCBS ainda passa em produção, mas classificação inexistente, grupo indevido e conta que não fecha já rejeitam. Esta é a cola das regras mais comuns, com o código de rejeição (cStat).
@@ -75,6 +77,7 @@ Exceções importantes: devolução, complementar, crédito 01/03/04/06 e débit
 - Aula 2 do curso (22/12/2026) tratará de validações e rejeições — completar.
 
 ## Relacionadas
+- [[Adiamento para 01-03-2027 - acordo homologado no STF (ADI 8053 e 8071)]]
 - [[NF-e RTC - campos novos, finalidades e referenciamento]]
 - [[Cálculo do IBS e da CBS na NF-e - base, valor líquido e total]]
 - [[_Reforma Tributária - mapa do módulo]]

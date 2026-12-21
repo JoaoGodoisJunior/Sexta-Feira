@@ -4,13 +4,15 @@ area: Tributário
 modulo: Reforma Tributária
 temas: [transição, alíquota de referência, CBS 2027, IBS 2027, extinção PIS/COFINS, IPI]
 fontes: [emc-132-2023-12-20, lcp-214-2025-01-16, Resolução SF 61/2026]
-status: válida
-revisar_em: 2027-01-31
+status: revisar
+revisar_em: 2026-12-28
 vigencia_conferida_em: 2026-12-21 (LC 214 na base, norma atualizada de 28/08/2026; Resolução SF 61/2026 conferida em notícias e no texto citado, não no DOU)
 certeza: texto expresso (LC 214, arts. 343, 344, 346 e 347); CBS de 10,4% = texto expresso combinado (Res. SF 61/2026 + art. 347)
 ---
 
 # Transição 2026–2033 e alíquotas de 2027
+
+> ⚠ **Atualização 21/12/2026 — adiamento para 01/03/2027.** O STF homologou (ad referendum do Plenário) acordo que mantém PIS/COFINS, IPI, IOF-Seguros, ICMS e ISS de 01/01 a 28/02/2027 e leva para **01/03/2027** o início da CBS, das novas alíquotas do IBS e do Imposto Seletivo. As datas de 2027 abaixo valem **a partir de 01/03/2027**, salvo onde indicado. Ver [[Adiamento para 01-03-2027 - acordo homologado no STF (ADI 8053 e 8071)]].
 
 ## Em uma frase
 Em 2027 a nota passa a ter três camadas ao mesmo tempo: o sistema antigo que ainda vale (ICMS e ISS), a CBS já cheia (10,4%) no lugar de PIS e COFINS, e o IBS ainda simbólico (0,05% estadual + 0,05% municipal).
@@ -28,7 +30,8 @@ Em 2027 a nota passa a ter três camadas ao mesmo tempo: o sistema antigo que ai
 | Ano | CBS | IBS | PIS/COFINS | IPI | ICMS/ISS | IS |
 |---|---|---|---|---|---|---|
 | 2026 | 0,9% (teste) | 0,1% (teste) | vigentes | vigente | vigentes | — |
-| 2027–2028 | 10,4% (2027) | 0,05% UF + 0,05% Mun | **extintos** | zero, salvo ZFM | vigentes | começa em 02/02/2027 |
+| jan–fev/2027 | — (acordo STF) | — (acordo STF) | **vigentes** | vigente | vigentes | — |
+| mar/2027–2028 | 10,4% (2027) | 0,05% UF + 0,05% Mun | **extintos** | zero, salvo ZFM | vigentes | começa em 01/03/2027 |
 | 2029–2032 | referência | sobe gradualmente | — | zero, salvo ZFM | caem gradualmente | — |
 | 2033 | referência | cheio | — | zero, salvo ZFM | **extintos** | — |
 
@@ -49,6 +52,7 @@ Em 2027 a nota passa a ter três camadas ao mesmo tempo: o sistema antigo que ai
 - Notícias sobre a Res. SF 61/2026: Mattos Filho, reformatributaria.com, Guia Tributário (dez/2026).
 
 ## Relacionadas
+- [[Adiamento para 01-03-2027 - acordo homologado no STF (ADI 8053 e 8071)]]
 - [[_Reforma Tributária - mapa do módulo]]
 - [[Cálculo do IBS e da CBS na NF-e - base, valor líquido e total]]
 - [[Imposto Seletivo - regime de 2027]]
