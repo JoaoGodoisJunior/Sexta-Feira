@@ -1,6 +1,6 @@
 ---
 tipo: índice
-atualizado: 2026-10-30
+atualizado: 2026-12-21
 fonte: repositório ctresb/leis (GitHub), textos baixados pelo projeto em 13 a 15/10/2026
 ---
 
@@ -14,11 +14,17 @@ fonte: repositório ctresb/leis (GitHub), textos baixados pelo projeto em 13 a 1
 - **RICMS-RS** (Decreto 37.699/1997): não está no repositório.
 - **Decreto RS 57.848/2024** (exclusão das autopeças da ST): não está no repositório; usado na nota [[ICMS-RS - autopeças fora da ST e antecipação nas compras interestaduais]].
 
+- **Lei 15.588/2026** (DOU 16/12/2026): CIDE-Digital e, no Cap. IV (arts. 17 a 34), o regime do Imposto Seletivo de 2027 que veio da MP 1.399. Planalto: `planalto.gov.br/ccivil_03/_ato2023-2026/2026/lei/l15588.htm`.
+- **Resolução do Senado 61/2026** (DOU 11/12/2026): CBS de referência de 10,5% em 2027 e redutor de 39,7% nas compras governamentais.
+- **Atos Conjuntos RFB/CGIBS 4, 5, 7 e 12/2026**: obrigatoriedade dos documentos, conformidade, eventos.
+- **NTs novas**: 2026.009 (CFOP devolução/recusa), 2026.011 (eventos IBS/CBS), 2026.013 (Imposto Seletivo na NF-e). **Versões novas** a trazer: 2026.005 v1.01, 2026.006 v1.02, 2026.007 v1.11, 2026.008 v1.02, 2026.010 v1.10.
+- **Tabelas do Portal da NF-e**: CST e cClassTrib (v1.71) e cCredPres.
+
 Para resolver: abrir no site oficial, salvar a página (Ctrl+S) em `01 Entrada/` e avisar o Claude.
 
 ## NF-e, NFC-e e Reforma (Notas Técnicas do Portal Nacional da NF-e)
 Pasta `NF-e e Reforma (Notas Técnicas)`, com os PDFs originais em `PDFs originais/`. Schemas (pacote **PL_010g v1.03**) em `05 Godois/validador-nfe-rtc/schemas/`.
-- [[NT 2025.002-RTC v1.53 - IBS CBS IS]] — leiaute e regras de validação do IBS, CBS e IS (10/2026; substitui a v1.52)
+- [[NT 2025.002-RTC v1.61 - IBS CBS IS]] — leiaute e regras de validação do IBS, CBS e IS (12/2026; substitui a v1.53, que fica no histórico do Git)
 - [[NT 2026.005-RTC v1.00 - Simples Nacional]] — adequações para o Simples Nacional
 - [[NT 2026.006-RTC v1.01 - Vinculação do pagamento]] — split payment: grupo YC e evento 110300 (produção em 16/11/2026)
 - [[NT 2026.007 v1.10 - Emissão sem IE e RV LCC]] — emissão por contribuinte exclusivo do IBS/CBS, sem IE
@@ -35,6 +41,8 @@ Pasta `NF-e e Reforma (Notas Técnicas)`, com os PDFs originais em `PDFs origina
 - [[lcp-225-2026-01-08]] — LC 225/2026, Código de Defesa do Contribuinte ✱
 - [[lcp-236-2026-09-04]] — LC 236/2026, altera o CTN (controvérsias, consensualidade) ✱
 - [[lcp-214-2025-01-16]] — LC 214/2025, IBS, CBS e IS (norma atualizada da Câmara, 28/08/2026; arts. 1º a 544 e anexos; PDF em `PDFs originais/`)
+- [[mpv-1399-2026-11-04]] — MP 1.399/2026, Imposto Seletivo 2027 (texto original + exposição de motivos; conteúdo incorporado à Lei 15.588/2026, Cap. IV — tabela de correspondência no arquivo)
+- Notas do tema: [[_Reforma Tributária - mapa do módulo]]
 
 ## Tributário vigente
 - [[lei-5172-1966-10-25]] — CTN

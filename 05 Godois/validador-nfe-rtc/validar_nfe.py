@@ -132,6 +132,9 @@ def validar(caminho_xml, pasta_schema):
         "crt": t(emit, "n:CRT"), "uf_emitente": t(emit, "n:enderEmit/n:UF"),
     })
 
+    compra_gov = ide.find("n:gCompraGov", NS) is not None
+    nota_normal = (t(ide, "n:finNFe") or "1") == "1"
+
     # ---------- Camada 2: itens ----------
     soma = {k: Decimal("0") for k in ["vBC", "vIBSUF", "vIBSMun", "vIBS", "vCBS"]}
     itens = []
@@ -174,6 +177,17 @@ def validar(caminho_xml, pasta_schema):
                     achado(achados, "alerta", "Coerência", f"item {n} · pIBSUF",
                            f"Alíquota de IBS estadual {aliq}% em nota de 2026.",
                            "No ano-teste de 2026 o IBS é de 0,1%. Confira se há redução, isenção ou outro tratamento que justifique.")
+                # 2027-2028: IBS 0,05% UF + 0,05% Mun (LC 214, art. 344; NT v1.61 UB18-10/UB37-10);
+                # CBS 2027 = 10,5% (Res. SF 61/2026) - 0,1 ponto (LC 214, art. 347) = 10,4% (UB56-20)
+                if ano in ("2027", "2028") and nota_normal and not tem_reducao and not compra_gov:
+                    esperado_aliq = {"gIBSUF": Decimal("0.05"), "gIBSMun": Decimal("0.05")}
+                    if ano == "2027":
+                        esperado_aliq["gCBS"] = Decimal("10.4")
+                    if grp in esperado_aliq and aliq != esperado_aliq[grp] and aliq != 0:
+                        achado(achados, "alerta", "Coerência", f"item {n} · {p}",
+                               f"Alíquota {aliq}% em {grp} numa nota de {ano}.",
+                               f"Em {ano} o esperado é {esperado_aliq[grp]}% (LC 214, arts. 344 e 347; Res. SF 61/2026; NT 2025.002 v1.61, regras UB18-10, UB37-10 e UB56-20 — rejeições 1026, 1036 e 1037). "
+                               "Confira se há redução, diferimento, ZFM/ALC, indTransicao408 ou outro tratamento que justifique.")
             soma["vBC"] += vbc
             vibs = d(g, "n:vIBS")
             if vibs is not None:

@@ -17,3 +17,4 @@ A tarefa agendada diária lê esta tabela e avisa quando houver revisão no dia.
 | Crimes contra o patrimônio | Penal | 2026-11-03 | 2026-11-04 | 2026-11-10 | 2026-12-03 | pendente |
 | Crimes contra a administração pública | Penal | 2026-11-03 | 2026-11-04 | 2026-11-10 | 2026-12-03 | pendente |
 | Crimes contra a dignidade sexual | Penal | 2026-11-03 | 2026-11-04 | 2026-11-10 | 2026-12-03 | pendente |
+| Reforma: NF-e campos novos, CST/cClassTrib, cálculo por fora, Simples puro × híbrido, IS 2027, eventos (curso Marla Murillo, Aula 1) | Reforma Tributária | 2026-12-21 | 2026-12-22 | 2026-12-28 | 2027-01-20 | pendente |
